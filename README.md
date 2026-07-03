@@ -10,7 +10,7 @@ A hardware repair on a MacBook Pro (Early 2015, 13-inch) that had developed a gr
 | Model Identifier | MacBookPro12,1 (A1502) |
 | CPU | Intel Core i5 (Dual Core) |
 | Storage | SSD |
-| OS (at time of diagnosis) | Linux Mint |
+| OS | Linux Mint |
 
 ## Diagnosing the Problem
 
